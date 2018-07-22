@@ -1,6 +1,6 @@
 Welcome to the geoMarker wiki!
 
-= Reference =
+# Reference
  * Python and GPS Tracking 
   https://www.sparkfun.com/tutorials/403
 
